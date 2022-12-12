@@ -1,13 +1,13 @@
 # Welcome to the Nuora wiki!
 
+## Backend Routes
+
 ## Database Scheme
 
 ## Feature List
 
-## User Stories
-
-## Backend Routes
-
 ## Frontend Routes
+
+## User Stories
 
 ## Wireframes
