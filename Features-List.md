@@ -3,35 +3,36 @@
 * New users can register a new account using username, email, password. 
 * Existing users can log in to their account with valid credentials.
 * Users can use a demo log in to browse the site.
-* Users cannot browse the site without logging in.
+* Users can browse the site without logging in, but can't use certain features such as asking qustions, adding answers or upvoting questions.
 * Users can be able to log out of their account.
 
-## Questions
+## Ask Questions
 
-* Logged in users can view all the questions on the website.
+* Users can view all the questions on the website.
 * Logged in users can create new questions.
 * Logged in users can edit their questions.
 * Logged in users can delete their questions.
 
-## Answers
+## Answers Questions
 
-* Logged in users can view all the answers about questions on the website.
+* Users can view all the answers about questions on the website.
 * Logged in users can add new answers.
 * Logged in users can edit their answers.
 * Logged in users can delete their answers.
 
-## Search Questions
+## Search for Questions
 
 * Logged in users can search for questions via keyword (case insensitive).
 
-## Topics
+## Upvote / Downvote Answer
 
-* Logged in users can view different
+* Logged in users can upvote answers they like.
+* Logged in users can downvore answers they dont't like.
 
-## Upvotes, order questions by popularity(Bonus)
+## Question Categories (Bonus)
 
-* Logged in users can upvote questions they like.
-* Logged in users can cancel the upvotes for questions.
-* Logged in users can 
+## Comment on Questions / Answers (Bonus)
 
-## Replies to comments(Bonus)
+## Polymorphic Up/Down Votes: Questions, Answers, Comments
+
+## Code Snippets in Answers (Bonus)
