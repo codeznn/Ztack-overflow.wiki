@@ -13,7 +13,7 @@
 * Logged in users can edit their questions.
 * Logged in users can delete their questions.
 
-## Answers Questions
+## Answer Questions
 
 * Users can view all the answers about questions on the website.
 * Logged in users can add new answers.
