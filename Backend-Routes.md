@@ -325,7 +325,7 @@ Returns the details of a channel specified by its id.
                "profilepic_url": "imgUrl",
                "content": "This is my first answer!"
                "attachment": "img",
-               "codeSnippets": "code",
+               "codeSnippet": "code",
                "votesNum": "10",
                "createdAt": "2021-11-19 20:39:36",
                "updatedAt": "2021-11-19 20:39:36",
@@ -600,7 +600,7 @@ Returns all the answers that belong to a question specified by id.
           "questionId": 1,
           "content": "This is my first answer!",
           "attachment": "img",
-          "codeSnippets": "code",
+          "codeSnippet": "code",
           "votesNum": 5,
           "createdAt": "2021-11-19 20:39:36",
           "updatedAt": "2021-11-19 20:39:36",
@@ -643,7 +643,7 @@ Create and return a new answer for a Question specified by id.
     {
        "content": "This is my first answer!",
        "attachment": "img",
-       "codeSnippets": "code",
+       "codeSnippet": "code",
     }
     ```
 
@@ -660,7 +660,7 @@ Create and return a new answer for a Question specified by id.
        "questionId": 1,
        "content": "This is my first answer!",
        "attachment": "img",
-       "codeSnippets": "code",
+       "codeSnippet": "code",
        "votesNum": 0,
        "createdAt": "2021-11-19 20:39:36",
        "updatedAt": "2021-11-19 20:39:36",
@@ -713,7 +713,7 @@ Update and return an existing answer.
     {
        "content": "This is my first answer!",
        "attachment": "img",
-       "codeSnippets": "code",
+       "codeSnippet": "code",
     }
     ```
 
@@ -730,7 +730,7 @@ Update and return an existing answer.
        "questionId": 1,
        "content": "This is my first answer!",
        "attachment": "img",
-       "codeSnippets": "code",
+       "codeSnippet": "code",
        "votesNum": 0,
        "createdAt": "2021-11-19 20:39:36",
        "updatedAt": "2021-11-19 20:39:36",
@@ -852,7 +852,7 @@ Edit and return a new vote for an Answer specified by id.
   * Body:
     ```json
     {
-       "vote": true,
+       "isVote": true,
     }
     ```
 
@@ -867,7 +867,7 @@ Edit and return a new vote for an Answer specified by id.
       "id": 1,
        "userId": 1,
        "answerId": 1,
-       "vote": true,
+       "isVote": true,
        "createdAt": "2021-11-19 20:39:36",
        "updatedAt": "2021-11-19 20:39:36",
     }
@@ -886,7 +886,7 @@ Create and return a new vote for an Answer specified by id.
   * Body:
     ```json
     {
-       "vote": false,
+       "isVote": false,
     }
     ```
 
@@ -901,7 +901,7 @@ Create and return a new vote for an Answer specified by id.
       "id": 1,
        "userId": 1,
        "answerId": 1,
-       "vote": false,
+       "isVote": false,
        "createdAt": "2021-11-19 20:39:36",
        "updatedAt": "2021-11-19 20:39:36",
     }
