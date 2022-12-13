@@ -180,6 +180,23 @@ user's information.
     }
     ```
 
+* Error response: User already exists with the specified username
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "User already exists",
+      "statusCode": 403,
+      "errors": {
+        "username": "User with that username already exists"
+      }
+    }
+    ```
+
+
 * Error response: Body validation errors
   * Status Code: 400
   * Headers:
