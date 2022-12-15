@@ -28,6 +28,9 @@
 
 * Logged in users can upvote answers they like.
 * Logged in users can downvore answers they dont't like.
+* Logged in users can view the total votes(number of upvotes minus number of downvotes).
+* Logged in users can change their upvote / downvote.
+* Logged in users can delete their upvote / downvote.
 
 ## Question Categories (Bonus)
 
