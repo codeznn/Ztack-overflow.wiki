@@ -86,7 +86,7 @@
 
 * As a logged in user, I want to be able to change my upvote / downvote.
 
-## Delete Upvote / Downvote 
+### Delete Upvote / Downvote 
 
 * As a logged in user, I want to be able to delete my upvote / downvote.
 
