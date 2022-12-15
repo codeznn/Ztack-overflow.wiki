@@ -73,8 +73,14 @@
 
 ## Vote Answer
 
-### upvote / downvote answer
+### upvote answer
 
-* As a logged in user, I want to be able to upvote / downvote answer.
-  * I can just upvote an answer once, and can also cancel my upvote.
-  * I can just downvote an answer once, and can also cancel my downvote.
+* As a logged in user, I want to be able to upvote a special answer.
+  * I can just upvote the answer once.
+    * I can also cancel my upvote.
+
+### downvote answer
+
+* As a logged in user, I want to be able to downvote a special answer.
+  * I can just downvote the answer once.
+    * I can also cancel my downvote.
