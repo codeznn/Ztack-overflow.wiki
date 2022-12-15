@@ -71,16 +71,22 @@
   * When I type in a keyword into the search bar on the homepage:
     * Questions including the keywords will be listed.
 
-## Vote Answer
+## Upvote / Downvote Answer
 
-### upvote answer
+### Create Upvote / Downvote
 
-* As a logged in user, I want to be able to upvote a special answer.
-  * I can just upvote the answer once.
-    * I can also cancel my upvote.
+* As a logged in user, I want to be able to upvote answers I like.
+* As a logged in user, I want to be able to downvote answers I don't like.
 
-### downvote answer
+### View Upvote / Downvote
 
-* As a logged in user, I want to be able to downvote a special answer.
-  * I can just downvote the answer once.
-    * I can also cancel my downvote.
+* As a user, I want to be able to view the total votes(upvotes - downvotes) of an answer.
+
+### Update Upvote / Downvote
+
+* As a logged in user, I want to be able to change my upvote / downvote.
+
+## Delete Upvote / Downvote 
+
+* As a logged in user, I want to be able to delete my upvote / downvote.
+
